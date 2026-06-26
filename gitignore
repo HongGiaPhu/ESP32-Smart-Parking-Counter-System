@@ -1,0 +1,9 @@
+# Arduino
+*.tmp
+*.bak
+
+# VS Code
+.vscode/
+
+# PlatformIO
+.pio/
